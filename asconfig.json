@@ -1,0 +1,14 @@
+{
+	"config": "airmobile",
+	"compilerOptions": {
+		"source-path": [
+			"src"
+		],
+		"library-path": [
+			"libs"
+		],
+		"output": "bin/AIRSample.swf"
+	},
+	"application": "AIRSample-app.xml",
+	"mainClass": "Main"
+}
